@@ -1,0 +1,6 @@
+{
+  "name": "Verdant Aura",
+  "description": "Premium 3D luxury herbal and health eCommerce experience featuring custom interactive 3D visualizations, rich animations, and natural healthcare products.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
